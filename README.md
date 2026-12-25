@@ -2,4 +2,4 @@
 
 ![01](Runes1/01.png)
 
-> *«Истина не терпит суеты».*
+> *«The truth does not tolerate fuss.».*
