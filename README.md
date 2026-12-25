@@ -1,5 +1,5 @@
 # SECRET OPTION
 
-![01](Runes1/01.png)
+![01](logo/logo.png)
 
 > *«The truth does not tolerate fuss.».*
