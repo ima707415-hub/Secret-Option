@@ -2,4 +2,4 @@
 
 ![01](logo/logo.png)
 
-> *Underestimate the snake.* <
+> *Underestimate the snake.*
