@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ima707415-hub.github.io/Secret-Option/sitemap.xml
+Sitemap: https://ima707415-hub.github.io/Secret-Option/sitemap-alt.xml
